@@ -8,11 +8,10 @@ devolve os dados reais para o usuário.
 
 ## Fluxo
 
-```
+
 Usuário → Chat (console) → Modelo de IA (llama3.2 via Ollama)
         → Servidor MCP (.NET 10) → API externa (Fake Store API)
         → resposta volta para o usuário
-```
 
 ## Arquitetura
 
@@ -35,8 +34,8 @@ O projeto tem dois aplicativos .NET 10:
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - [Ollama](https://ollama.com/download) instalado e em execução
 - Modelo **llama3.2** baixado:
-  ```powershell
-  ollama pull llama3.2
+  
+  Comando em powershell: ollama pull llama3.2
   ```
 - (Opcional) [Node.js](https://nodejs.org) — apenas se quiser testar o servidor
   isoladamente com o MCP Inspector.
@@ -44,16 +43,16 @@ O projeto tem dois aplicativos .NET 10:
 ## Como rodar
 
 1. Confirme que o Ollama está em execução:
-   ```powershell
-   curl.exe http://localhost:11434
-   ```
+   powershell - { curl ou Invoke-RestMethod }.exe http://localhost:11434   ```
    Deve responder `Ollama is running`.
 
 2. Execute o cliente de chat (ele sobe o servidor MCP automaticamente):
-   ```powershell
+   
+   powershell
+   
    cd ChatClient
+   
    dotnet run
-   ```
 
 3. O terminal mostrará as ferramentas encontradas e abrirá o chat.
    Digite suas perguntas. Para encerrar, digite `sair`.
