@@ -1,0 +1,15 @@
+# Pastas de build do .NET
+bin/
+obj/
+
+# Arquivos de usuário e cache do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Logs e temporários
+*.log
